@@ -64,5 +64,21 @@
     94
   ],
   "total_moves": 896,
-  "cleanup_complete": false
+  "cleanup_complete": false,
+  "descent_start": {
+    "tbl": 1,
+    "toff": 5,
+    "hstrt": 7,
+    "hend": 4,
+    "tpfd": 2
+  },
+  "descent_managed": {
+    "stepper_x": {
+      "tbl": 1,
+      "toff": 5,
+      "hstrt": 7,
+      "hend": 4,
+      "tpfd": 2
+    }
+  }
 }

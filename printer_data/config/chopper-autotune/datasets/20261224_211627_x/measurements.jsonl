@@ -1,0 +1,1 @@
+{"id": "baseline", "kind": "baseline", "source": "stream", "ts": "2026-12-24T18:16:43+00:00", "score": {"samples": 3093, "sample_rate_hz": 3189.2, "median_magnitude": 194.75319683583564, "p95_magnitude": 459.22383704586474, "rms": 248.02151875134248}, "raw": "raw.sqlite3#86b3c9a1ff504f68aa3a30352632f104", "status": "ok"}
