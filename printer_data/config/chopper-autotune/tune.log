@@ -146,3 +146,54 @@ stepper_x: klipper_tmc_autotune registers {'tbl': 1, 'toff': 5, 'hstrt': 7, 'hen
   tbl1_toff3_hstrt7_hend3_tpfd4 -> 6479.5
   tbl1_toff3_hstrt7_hend3_tpfd5 -> 6436.0
   tbl1_toff3_hstrt7_hend3_tpfd6 -> 6415.5
+  tbl1_toff3_hstrt7_hend3_tpfd7 -> 6437.6
+  tbl1_toff3_hstrt7_hend3_tpfd8 -> 6486.6
+  tbl1_toff3_hstrt7_hend3_tpfd9 -> 6439.5
+  tbl1_toff3_hstrt7_hend3_tpfd10 -> 6414.5
+  tbl1_toff3_hstrt7_hend3_tpfd11 -> 6433.2
+  tbl1_toff3_hstrt7_hend3_tpfd12 -> 6480.3
+  tbl1_toff3_hstrt7_hend3_tpfd13 -> 6482.3
+Restoring baseline registers, homing
+Warning: raw capture not stored (tbl1_toff3_hstrt7_hend3_tpfd12_v94_i0_fwd: database or disk is full)
+Warning: raw capture not stored (tbl1_toff3_hstrt7_hend3_tpfd14_v94_i0_rev: database or disk is full)
+Traceback (most recent call last):
+  File "/home/mks/chopper-autotune/.venv/bin/chopper-autotune", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/cli.py", line 700, in main
+    return dispatch(args)
+           ^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/cli.py", line 729, in dispatch
+    return run_tune(args)
+           ^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/tune.py", line 218, in run_tune
+    code, root = collect(kl, search, popup=False)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 2676, in collect
+    ok, failed = run_descent(hw, ds, args, space, speeds, travel, accel, done,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 2360, in run_descent
+    best = multi_start_descent(hw.driver, space, start, evaluate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/search.py", line 80, in multi_start_descent
+    candidate = coordinate_descent(driver, space, start, evaluate, rounds)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/search.py", line 50, in coordinate_descent
+    consider(replace(best, tpfd=value))
+  File "/home/mks/chopper-autotune/chopper_autotune/search.py", line 33, in consider
+    score = evaluate(candidate)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 2324, in evaluate
+    combo_ok, combo_failed, magnitudes, combo_clicks = measure_combo(
+                                                       ^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 1835, in measure_combo
+    record = run_measurement(hw, ds, args, combo, speed, iteration, direction,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 1684, in run_measurement
+    return measure_move(hw, ds, args, record, speed, args.measure_time, travel, direction, accel,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 1665, in measure_move
+    ds.append(record)
+  File "/home/mks/chopper-autotune/chopper_autotune/dataset.py", line 212, in append
+    with self.records_path.open('ab+') as f:
+OSError: [Errno 28] No space left on device
