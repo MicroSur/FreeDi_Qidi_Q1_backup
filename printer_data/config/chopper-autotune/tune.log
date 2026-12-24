@@ -102,3 +102,5 @@ stepper_x: klipper_tmc_autotune registers {'tbl': 1, 'toff': 5, 'hstrt': 7, 'hen
   tbl2_toff4_hstrt5_hend4_tpfd2 -> 8063.0
   tbl2_toff4_hstrt6_hend4_tpfd2 -> 8003.5
   tbl2_toff4_hstrt7_hend0_tpfd2 -> 7732.0
+  tbl2_toff4_hstrt7_hend1_tpfd2 -> 7845.2
+  tbl2_toff4_hstrt7_hend2_tpfd2 -> 7795.2
