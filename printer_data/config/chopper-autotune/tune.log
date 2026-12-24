@@ -60,3 +60,11 @@ Scanning with Klipper default registers tbl2_toff3_hstrt5_hend2_tpfd4 — the cu
 [50/51] 118 mm/s: median 1758.1
 [51/51] 120 mm/s: median 1830.6
 Restoring registers, homing
+Done in 2m: report /home/mks/printer_data/config/chopper-autotune/datasets/20261224_214424_speed_x/report.html
+Resonance peaks: 94 mm/s (magnitude 7487)
+Driver tmc2240 on stepper_x (motor A), accelerometer adxl345, kinematics corexy, baseline {'tbl': 2, 'toff': 3, 'hstrt': 5, 'hend': 2, 'tpfd': 4}
+Klipper settings for stepper_x: run_current=1.07, microsteps=32, interpolate=True, slope_control=0
+Cruise 1.25s does not fit the axis at 94 mm/s: shrinking to 0.97s (ranking is window-length invariant down to ~0.4s, measured)
+Plan: multi-start coordinate descent, about 416 candidates -> about 896 moves of 100.0mm, capture stream, ETA 21m 46s
+Registers the run tries: TBL=1:3 TOFF=1:8 HSTRT=0:7 HEND=0:15 TPFD=0:15 MAX_HYSTERESIS=15
+note: tmc2240 stepper_y, tmc2240 stepper_x stay at their full run_current at standstill, so a standstill heats the driver like a move (#133): cool the drivers. Klipper advises against a hold_current below run_current: a change of current can move a motor
