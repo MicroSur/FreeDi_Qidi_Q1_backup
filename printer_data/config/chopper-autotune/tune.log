@@ -8,3 +8,7 @@ Preparing: home XY, park at center, switch the gantry and head motors off
 Baseline noise: median magnitude 190.3
 stepper_x: klipper_tmc_autotune registers {'tbl': 1, 'toff': 5, 'hstrt': 7, 'hend': 4, 'tpfd': 2}, put back at the end
 Scanning with Klipper default registers tbl2_toff3_hstrt5_hend2_tpfd4 — the current tuning would mask the peaks
+[1/51] 20 mm/s: median 1048.0
+[2/51] 22 mm/s: median 1576.9
+[3/51] 24 mm/s: median 978.5
+[4/51] 26 mm/s: median 773.9
