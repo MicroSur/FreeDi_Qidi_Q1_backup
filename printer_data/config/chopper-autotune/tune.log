@@ -71,3 +71,5 @@ note: tmc2240 stepper_y, tmc2240 stepper_x stay at their full run_current at sta
 Preparing: home XY, park at center, switch the gantry and head motors off
 Baseline noise: median magnitude 194.8
 stepper_x: klipper_tmc_autotune registers {'tbl': 1, 'toff': 5, 'hstrt': 7, 'hend': 4, 'tpfd': 2}, put back at the end
+  tbl1_toff5_hstrt7_hend4_tpfd2 -> 6777.2
+  tbl1_toff2_hstrt7_hend4_tpfd2 -> 6561.6
