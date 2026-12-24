@@ -45,3 +45,7 @@ Scanning with Klipper default registers tbl2_toff3_hstrt5_hend2_tpfd4 — the cu
 [35/51] 88 mm/s: median 4791.9
 [36/51] 90 mm/s: median 4595.9
 [37/51] 92 mm/s: median 6048.5
+[38/51] 94 mm/s: median 6677.3
+[39/51] 96 mm/s: median 4747.1
+[40/51] 98 mm/s: median 2978.8
+[41/51] 100 mm/s: median 2435.4
