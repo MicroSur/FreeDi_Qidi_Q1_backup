@@ -1,1 +1,7 @@
 === Motor A ===
+Driver tmc2240 on stepper_x (motor A), accelerometer adxl345, kinematics corexy, registers {'tbl': 2, 'toff': 3, 'hstrt': 5, 'hend': 2, 'tpfd': 4}
+Klipper settings for stepper_x: run_current=1.07, microsteps=32, interpolate=True, slope_control=0
+Plan: 51 speeds (20..120 step 2) -> 102 moves, capture stream, ETA 2m 22s
+A rising curve without a peak may add up to 94 additional moves through 214 mm/s.
+note: tmc2240 stepper_y, tmc2240 stepper_x stay at their full run_current at standstill, so a standstill heats the driver like a move (#133): cool the drivers. Klipper advises against a hold_current below run_current: a change of current can move a motor
+Preparing: home XY, park at center, switch the gantry and head motors off
