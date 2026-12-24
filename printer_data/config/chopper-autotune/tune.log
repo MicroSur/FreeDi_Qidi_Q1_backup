@@ -73,3 +73,6 @@ Baseline noise: median magnitude 194.8
 stepper_x: klipper_tmc_autotune registers {'tbl': 1, 'toff': 5, 'hstrt': 7, 'hend': 4, 'tpfd': 2}, put back at the end
   tbl1_toff5_hstrt7_hend4_tpfd2 -> 6777.2
   tbl1_toff2_hstrt7_hend4_tpfd2 -> 6561.6
+  tbl1_toff3_hstrt7_hend4_tpfd2 -> 6441.6
+  tbl1_toff4_hstrt7_hend4_tpfd2 -> 6694.3
+  tbl1_toff6_hstrt7_hend4_tpfd2 -> 7839.0 audible
