@@ -5,3 +5,7 @@ Plan: 51 speeds (20..120 step 2) -> 102 moves, capture stream, ETA 2m 22s
 A rising curve without a peak may add up to 94 additional moves through 214 mm/s.
 note: tmc2240 stepper_y, tmc2240 stepper_x stay at their full run_current at standstill, so a standstill heats the driver like a move (#133): cool the drivers. Klipper advises against a hold_current below run_current: a change of current can move a motor
 Preparing: home XY, park at center, switch the gantry and head motors off
+Baseline noise: median magnitude 185.9
+stepper_x: klipper_tmc_autotune registers {'tbl': 1, 'toff': 5, 'hstrt': 7, 'hend': 4, 'tpfd': 2}, put back at the end
+Scanning with Klipper default registers tbl2_toff3_hstrt5_hend2_tpfd4 — the current tuning would mask the peaks
+[1/51] 20 mm/s: median 1286.3
