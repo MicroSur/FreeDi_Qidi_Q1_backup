@@ -64,7 +64,7 @@
     94
   ],
   "total_moves": 896,
-  "cleanup_complete": false,
+  "cleanup_complete": true,
   "descent_start": {
     "tbl": 1,
     "toff": 5,
@@ -81,52 +81,101 @@
       "tpfd": 2
     }
   },
-  "validation_rounds": [
-    [
-      {
-        "tbl": 1,
-        "toff": 5,
-        "hstrt": 7,
-        "hend": 4,
-        "tpfd": 2
-      },
-      {
-        "tbl": 1,
-        "toff": 2,
-        "hstrt": 7,
-        "hend": 4,
-        "tpfd": 2
-      },
-      {
-        "tbl": 1,
+  "winner": {
+    "tbl": 1,
+    "toff": 5,
+    "hstrt": 7,
+    "hend": 4,
+    "tpfd": 2
+  },
+  "kept": true,
+  "improvement": 1.06,
+  "final_rounds": {
+    "first": 3,
+    "count": 4,
+    "references": {
+      "defaults": {
+        "tbl": 2,
         "toff": 3,
-        "hstrt": 7,
-        "hend": 4,
-        "tpfd": 2
-      }
-    ],
-    [
-      {
+        "hstrt": 5,
+        "hend": 2,
+        "tpfd": 4
+      },
+      "candidate": {
         "tbl": 1,
         "toff": 4,
         "hstrt": 7,
         "hend": 4,
         "tpfd": 2
-      },
-      {
-        "tbl": 1,
-        "toff": 3,
-        "hstrt": 7,
-        "hend": 0,
-        "tpfd": 2
-      },
-      {
-        "tbl": 2,
-        "toff": 2,
-        "hstrt": 7,
-        "hend": 4,
-        "tpfd": 2
       }
-    ]
-  ]
+    }
+  },
+  "tune_comparison": {
+    "current": {
+      "tbl": 1,
+      "toff": 5,
+      "hstrt": 7,
+      "hend": 4,
+      "tpfd": 2
+    },
+    "yours": [
+      9863.514218348893,
+      9830.7089882338,
+      9876.339978026988,
+      9949.837961848669
+    ],
+    "defaults": [
+      10393.529213305967,
+      10579.909571992197,
+      10447.176551494787,
+      10490.011108574723
+    ],
+    "selected": [
+      9863.514218348893,
+      9830.7089882338,
+      9876.339978026988,
+      9949.837961848669
+    ],
+    "repeatability": {
+      "reference": "defaults",
+      "forward": {
+        "selected": {
+          "count": 4,
+          "median": 10023.31608722309,
+          "minimum": 9938.709595466156,
+          "maximum": 10068.14071721993,
+          "range_pct": 1.29,
+          "near_floor": false
+        },
+        "reference": {
+          "count": 4,
+          "median": 10621.539478265955,
+          "minimum": 10563.842430250028,
+          "maximum": 10704.015100240284,
+          "range_pct": 1.32,
+          "near_floor": false
+        },
+        "within_range": false
+      },
+      "reverse": {
+        "selected": {
+          "count": 4,
+          "median": 9753.187505348926,
+          "minimum": 9593.27725924767,
+          "maximum": 9887.667535838915,
+          "range_pct": 3.02,
+          "near_floor": false
+        },
+        "reference": {
+          "count": 4,
+          "median": 10361.159816535872,
+          "minimum": 10132.192726897278,
+          "maximum": 10455.804043744109,
+          "range_pct": 3.12,
+          "near_floor": false
+        },
+        "within_range": false
+      }
+    }
+  }
 }
