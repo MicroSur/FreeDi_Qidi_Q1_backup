@@ -599,3 +599,9 @@ Re-homing to reset accumulated drift
   tbl2_toff1_hstrt0_hend0_tpfd2 -> 14845.6
   tbl2_toff2_hstrt0_hend0_tpfd2 -> 14624.4
   tbl2_toff3_hstrt0_hend0_tpfd2 -> 14631.9
+  tbl2_toff4_hstrt0_hend0_tpfd2 -> 14801.0
+  tbl2_toff5_hstrt0_hend0_tpfd2 -> 17472.2 audible
+  tbl2_toff6_hstrt0_hend0_tpfd2 -> 17203.1 audible
+  tbl2_toff7_hstrt0_hend0_tpfd2 -> 16997.8 audible
+  tbl2_toff8_hstrt0_hend0_tpfd2 -> 16737.4 audible
+  tbl3_toff1_hstrt0_hend0_tpfd2 -> 14664.7
