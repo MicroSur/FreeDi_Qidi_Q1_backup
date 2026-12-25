@@ -78,3 +78,6 @@ stepper_x: klipper_tmc_autotune registers {'tbl': 1, 'toff': 5, 'hstrt': 7, 'hen
   tbl1_toff6_hstrt7_hend4_tpfd2 -> 12459.1 audible
   tbl1_toff7_hstrt7_hend4_tpfd2 -> 12229.7 audible
   tbl1_toff8_hstrt7_hend4_tpfd2 -> 12189.0 audible
+  tbl2_toff1_hstrt7_hend4_tpfd2 -> 10893.7
+  tbl2_toff2_hstrt7_hend4_tpfd2 -> 10550.7
+  tbl2_toff3_hstrt7_hend4_tpfd2 -> 10739.6
