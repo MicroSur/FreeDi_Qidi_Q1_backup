@@ -573,3 +573,7 @@ Seeded from /home/mks/printer_data/config/chopper-autotune/datasets/20261225_230
   tbl3_toff5_hstrt2_hend15_tpfd2 -> 18626.2 audible
   tbl3_toff6_hstrt2_hend15_tpfd2 -> 18168.8 audible
   tbl3_toff7_hstrt2_hend15_tpfd2 -> 17940.1 audible
+  tbl3_toff8_hstrt2_hend15_tpfd2 -> 17856.1 audible
+  tbl1_toff5_hstrt0_hend15_tpfd2 -> 15644.2
+  tbl1_toff5_hstrt1_hend15_tpfd2 -> 15688.8
+Re-homing to reset accumulated drift
