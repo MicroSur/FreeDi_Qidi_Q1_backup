@@ -72,3 +72,6 @@ Preparing: home XY, park at center, switch the gantry and head motors off
 Baseline noise: median magnitude 185.1
 stepper_x: klipper_tmc_autotune registers {'tbl': 1, 'toff': 5, 'hstrt': 7, 'hend': 4, 'tpfd': 2}, put back at the end
   tbl1_toff5_hstrt7_hend4_tpfd2 -> 9224.0
+  tbl1_toff2_hstrt7_hend4_tpfd2 -> 10004.7
+  tbl1_toff3_hstrt7_hend4_tpfd2 -> 10173.5
+  tbl1_toff4_hstrt7_hend4_tpfd2 -> 10512.6
