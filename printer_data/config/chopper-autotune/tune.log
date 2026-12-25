@@ -383,3 +383,7 @@ Seeded from /home/mks/printer_data/config/chopper-autotune/datasets/20261225_230
   tbl1_toff6_hstrt7_hend0_tpfd2 -> 17560.0 audible
   tbl1_toff7_hstrt7_hend0_tpfd2 -> 17219.7 audible
   tbl1_toff8_hstrt7_hend0_tpfd2 -> 16706.9 audible
+  tbl2_toff1_hstrt7_hend0_tpfd2 -> 14773.4
+  tbl2_toff2_hstrt7_hend0_tpfd2 -> 14626.7
+  tbl2_toff3_hstrt7_hend0_tpfd2 -> 14795.5
+  tbl2_toff4_hstrt7_hend0_tpfd2 -> 15008.8
