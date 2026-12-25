@@ -605,3 +605,92 @@ Re-homing to reset accumulated drift
   tbl2_toff7_hstrt0_hend0_tpfd2 -> 16997.8 audible
   tbl2_toff8_hstrt0_hend0_tpfd2 -> 16737.4 audible
   tbl3_toff1_hstrt0_hend0_tpfd2 -> 14664.7
+  tbl3_toff2_hstrt0_hend0_tpfd2 -> 14514.8
+  tbl3_toff3_hstrt0_hend0_tpfd2 -> 14724.2
+  tbl3_toff4_hstrt0_hend0_tpfd2 -> 14764.5
+  tbl3_toff5_hstrt0_hend0_tpfd2 -> 17466.0 audible
+  tbl3_toff6_hstrt0_hend0_tpfd2 -> 17127.4 audible
+  tbl3_toff7_hstrt0_hend0_tpfd2 -> 17171.0 audible
+  tbl3_toff8_hstrt0_hend0_tpfd2 -> 16543.6 audible
+  tbl3_toff2_hstrt1_hend0_tpfd2 -> 14549.7
+  tbl3_toff2_hstrt2_hend0_tpfd2 -> 14492.0
+  tbl3_toff2_hstrt4_hend0_tpfd2 -> 14583.6
+  tbl3_toff2_hstrt5_hend0_tpfd2 -> 14609.9
+  tbl3_toff2_hstrt6_hend0_tpfd2 -> 14422.4
+  tbl3_toff2_hstrt6_hend2_tpfd2 -> 14650.4
+  tbl3_toff2_hstrt6_hend3_tpfd2 -> 14802.8
+  tbl3_toff2_hstrt6_hend4_tpfd2 -> 14814.6
+  tbl3_toff2_hstrt6_hend5_tpfd2 -> 15044.1
+  tbl3_toff2_hstrt6_hend6_tpfd2 -> 14986.3
+  tbl3_toff2_hstrt6_hend7_tpfd2 -> 15163.4
+  tbl3_toff2_hstrt6_hend8_tpfd2 -> 15256.6
+  tbl3_toff2_hstrt6_hend9_tpfd2 -> 15399.5
+  tbl3_toff2_hstrt6_hend10_tpfd2 -> 15547.7
+  tbl3_toff2_hstrt6_hend11_tpfd2 -> 15577.9
+  tbl3_toff2_hstrt6_hend0_tpfd0 -> 14494.9
+  tbl3_toff2_hstrt6_hend0_tpfd1 -> 14525.1
+  tbl3_toff2_hstrt6_hend0_tpfd3 -> 14425.6
+  tbl3_toff2_hstrt6_hend0_tpfd4 -> 14445.3
+  tbl3_toff2_hstrt6_hend0_tpfd5 -> 14442.4
+  tbl3_toff2_hstrt6_hend0_tpfd6 -> 14448.1
+  tbl3_toff2_hstrt6_hend0_tpfd7 -> 14460.3
+  tbl3_toff2_hstrt6_hend0_tpfd8 -> 14439.0
+  tbl3_toff2_hstrt6_hend0_tpfd9 -> 14465.1
+  tbl3_toff2_hstrt6_hend0_tpfd10 -> 14451.7
+  tbl3_toff2_hstrt6_hend0_tpfd11 -> 14452.3
+  tbl3_toff2_hstrt6_hend0_tpfd12 -> 14392.5
+  tbl3_toff2_hstrt6_hend0_tpfd13 -> 14495.5
+Restoring baseline registers, homing
+Warning: raw capture not stored (tbl3_toff2_hstrt4_hend0_tpfd2_v96_i0_rev: database or disk is full)
+Warning: raw capture not stored (tbl3_toff2_hstrt6_hend2_tpfd2_v96_i0_fwd: database or disk is full)
+Warning: raw capture not stored (tbl3_toff2_hstrt6_hend2_tpfd2_v96_i0_rev: database or disk is full)
+Warning: raw capture not stored (tbl3_toff2_hstrt6_hend4_tpfd2_v96_i0_rev: database or disk is full)
+Warning: raw capture not stored (tbl3_toff2_hstrt6_hend7_tpfd2_v96_i0_rev: database or disk is full)
+Warning: raw capture not stored (tbl3_toff2_hstrt6_hend10_tpfd2_v96_i0_rev: database or disk is full)
+Warning: raw capture not stored (tbl3_toff2_hstrt6_hend0_tpfd0_v96_i0_rev: database or disk is full)
+Warning: raw capture not stored (tbl3_toff2_hstrt6_hend0_tpfd4_v96_i0_rev: database or disk is full)
+Warning: raw capture not stored (tbl3_toff2_hstrt6_hend0_tpfd6_v96_i0_rev: database or disk is full)
+Warning: raw capture not stored (tbl3_toff2_hstrt6_hend0_tpfd9_v96_i0_rev: database or disk is full)
+Warning: raw capture not stored (tbl3_toff2_hstrt6_hend0_tpfd11_v96_i0_rev: database or disk is full)
+Warning: raw capture not stored (tbl3_toff2_hstrt6_hend0_tpfd14_v96_i0_fwd: database or disk is full)
+Traceback (most recent call last):
+  File "/home/mks/chopper-autotune/.venv/bin/chopper-autotune", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/cli.py", line 700, in main
+    return dispatch(args)
+           ^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/cli.py", line 729, in dispatch
+    return run_tune(args)
+           ^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/tune.py", line 218, in run_tune
+    code, root = collect(kl, search, popup=False)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 2676, in collect
+    ok, failed = run_descent(hw, ds, args, space, speeds, travel, accel, done,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 2360, in run_descent
+    best = multi_start_descent(hw.driver, space, start, evaluate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/search.py", line 80, in multi_start_descent
+    candidate = coordinate_descent(driver, space, start, evaluate, rounds)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/search.py", line 50, in coordinate_descent
+    consider(replace(best, tpfd=value))
+  File "/home/mks/chopper-autotune/chopper_autotune/search.py", line 33, in consider
+    score = evaluate(candidate)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 2324, in evaluate
+    combo_ok, combo_failed, magnitudes, combo_clicks = measure_combo(
+                                                       ^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 1835, in measure_combo
+    record = run_measurement(hw, ds, args, combo, speed, iteration, direction,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 1684, in run_measurement
+    return measure_move(hw, ds, args, record, speed, args.measure_time, travel, direction, accel,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mks/chopper-autotune/chopper_autotune/collect.py", line 1665, in measure_move
+    ds.append(record)
+  File "/home/mks/chopper-autotune/chopper_autotune/dataset.py", line 212, in append
+    with self.records_path.open('ab+') as f:
+OSError: [Errno 28] No space left on device
